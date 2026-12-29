@@ -1,0 +1,520 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#536653">
+<title>Nourish Hair Health Beauty | Innisfail QLD</title>
+<meta name="description" content="Discover Nourish Hair Health Beauty in Innisfail Estate, Queensland. Contact the salon for hair and beauty enquiries.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+:root{
+ --green:#536653;
+ --deep:#344637;
+ --sage:#a8b59b;
+ --pale:#e9eee4;
+ --cream:#f8f5ee;
+ --sand:#e8dfd1;
+ --white:#fffefa;
+ --ink:#343c34;
+ --muted:#7c8178;
+ --gold:#b69b6b;
+ --line:#e8e6dc;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{font-family:'DM Sans',sans-serif;color:var(--ink);background:var(--white);line-height:1.7}
+a{text-decoration:none;color:inherit}
+img{display:block;width:100%;object-fit:cover}
+button{font:inherit;cursor:pointer}
+.container{width:min(1170px,90%);margin:auto}
+.topbar{background:var(--deep);color:#e9eee4;padding:9px 0;font-size:11px;letter-spacing:.7px}
+.topbar .container{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}
+.topbar a{color:white;font-weight:700}
+header{position:sticky;top:0;z-index:50;background:rgba(255,254,250,.96);backdrop-filter:blur(12px);border-bottom:1px solid var(--line)}
+.nav{height:82px;display:flex;align-items:center;justify-content:space-between;gap:20px}
+.brand{font-family:'Playfair Display',serif;font-size:23px;color:var(--deep);line-height:1.05;font-weight:600}
+.brand small{display:block;font-family:'DM Sans',sans-serif;font-size:9px;letter-spacing:3px;color:var(--green);margin-top:7px;font-weight:700}
+.navlinks{display:flex;align-items:center;gap:27px;font-size:11px;font-weight:700;letter-spacing:.8px;color:#586153}
+.navlinks a:hover{color:var(--gold)}
+.btn{display:inline-flex;align-items:center;justify-content:center;padding:14px 22px;border-radius:3px;font-size:11px;letter-spacing:1px;font-weight:700;transition:.25s;border:1px solid transparent}
+.btn-green{background:var(--green);color:white}
+.btn-green:hover{background:var(--deep);transform:translateY(-2px)}
+.btn-outline{border-color:#ffffffa6;color:white}
+.btn-outline:hover{background:white;color:var(--deep)}
+.btn-light{background:var(--cream);color:var(--deep)}
+.menu-btn{display:none;background:none;border:0;color:var(--deep);font-size:25px}
+.hero{position:relative;min-height:680px;background:var(--deep);color:white;display:flex;align-items:center;overflow:hidden}
+.hero:before{content:"";position:absolute;inset:0;background:linear-gradient(90deg,rgba(37,52,39,.91),rgba(37,52,39,.68) 46%,rgba(37,52,39,.12)),url('https://images.unsplash.com/photo-1522337360788-8b13dee7a37e?auto=format&fit=crop&w=2000&q=90') center 38%/cover}
+.hero .container{position:relative;padding:100px 0}
+.hero-copy{max-width:680px}
+.eyebrow{font-size:10px;letter-spacing:3px;color:#d9d8b9;font-weight:700;text-transform:uppercase;margin-bottom:23px}
+.hero h1{font-family:'Playfair Display',serif;font-size:clamp(48px,7vw,82px);font-weight:500;line-height:1.04;letter-spacing:-1.5px;margin-bottom:25px}
+.hero h1 em{color:#d9d8b9;font-weight:400}
+.hero p{font-size:15px;line-height:1.95;color:#eceee5;max-width:540px;margin-bottom:31px}
+.hero-actions{display:flex;gap:12px;flex-wrap:wrap}
+.hero-meta{display:flex;gap:25px;flex-wrap:wrap;border-top:1px solid #ffffff4a;padding-top:22px;margin-top:43px;color:#e7e9df;font-size:11px}
+.hero-meta span:before{content:"✦";color:#d9d8b9;margin-right:9px}
+.intro{padding:100px 0}
+.intro-grid{display:grid;grid-template-columns:1fr 1fr;gap:75px;align-items:center}
+.intro-images{position:relative;padding:0 35px 35px 0}
+.intro-images img{height:490px;border-radius:3px}
+.intro-inset{position:absolute;right:0;bottom:0;width:45%;height:200px;border:8px solid var(--white);object-fit:cover}
+.image-caption{position:absolute;left:0;top:20px;background:var(--cream);padding:12px 18px;color:var(--green);font-family:'Playfair Display',serif;font-style:italic;font-size:14px}
+.kicker{font-size:10px;text-transform:uppercase;letter-spacing:2.5px;color:var(--green);font-weight:700;margin-bottom:14px}
+h2{font-family:'Playfair Display',serif;font-size:clamp(33px,4vw,49px);font-weight:500;line-height:1.2;color:var(--deep);margin-bottom:20px}
+.intro-copy p,.section-desc,.experience-copy p{font-size:14px;line-height:2;color:var(--muted)}
+.intro-copy p+p{margin-top:14px}
+.signature{font-family:'Playfair Display',serif;color:var(--green);font-size:18px;font-style:italic;margin-top:25px}
+.services{padding:90px 0;background:var(--cream)}
+.section-heading{text-align:center;max-width:700px;margin:0 auto 45px}
+.section-desc{max-width:610px;margin:0 auto}
+.service-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
+.service-card{background:var(--white);border:1px solid var(--line);padding:30px 27px;transition:.3s}
+.service-card:hover{transform:translateY(-5px);box-shadow:0 15px 35px #394b3812}
+.service-icon{font-size:27px;color:var(--green);margin-bottom:18px}
+.service-card h3{font-family:'Playfair Display',serif;font-size:21px;color:var(--deep);font-weight:500;margin-bottom:10px}
+.service-card p{font-size:12px;color:var(--muted);line-height:1.9}
+.experience{padding:100px 0}
+.experience-grid{display:grid;grid-template-columns:1fr 1fr;gap:70px;align-items:center}
+.experience-photo img{height:500px;border-radius:3px}
+.experience-copy p{margin-bottom:15px}
+.experience-points{display:grid;grid-template-columns:1fr 1fr;gap:18px;margin-top:28px}
+.experience-point{border-left:2px solid var(--sage);padding-left:14px}
+.experience-point strong{display:block;color:var(--deep);font-family:'Playfair Display',serif;font-size:17px;font-weight:500}
+.experience-point span{font-size:11px;color:var(--muted)}
+.gallery{padding:90px 0;background:var(--pale)}
+.gallery-grid{display:grid;grid-template-columns:1.2fr 1fr 1fr;grid-template-rows:235px 235px;gap:13px}
+.gallery-grid img{height:100%;border-radius:3px;transition:.35s}
+.gallery-grid img:hover{filter:brightness(.88)}
+.gallery-grid img:first-child{grid-row:span 2}
+.gallery-grid img:last-child{grid-column:span 2}
+.gallery-note{text-align:center;font-size:10px;color:#798477;margin-top:16px}
+.quote{padding:90px 0;text-align:center;background:var(--cream)}
+.quote-mark{font-family:'Playfair Display',serif;font-size:68px;color:var(--sage);line-height:1}
+.quote blockquote{max-width:760px;margin:0 auto;font-family:'Playfair Display',serif;font-size:clamp(25px,3.5vw,37px);line-height:1.45;color:var(--deep)}
+.quote p{font-size:10px;color:var(--green);letter-spacing:2px;margin-top:22px;font-weight:700}
+.inspiration{padding:90px 0}
+.inspiration-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
+.inspiration-card{position:relative;height:350px;overflow:hidden;background:var(--deep)}
+.inspiration-card img{height:100%;transition:.5s}
+.inspiration-card:hover img{transform:scale(1.04)}
+.inspiration-card:after{content:"";position:absolute;inset:0;background:linear-gradient(0deg,#1c2d21b8,transparent 65%)}
+.inspiration-card div{position:absolute;bottom:22px;left:23px;z-index:1;color:white}
+.inspiration-card h3{font-family:'Playfair Display',serif;font-size:21px;font-weight:500}
+.inspiration-card p{font-size:11px;color:#ecefe4}
+.appointment{background:var(--green);color:white;padding:68px 0}
+.appointment .container{display:flex;align-items:center;justify-content:space-between;gap:30px}
+.appointment h2{color:white;font-size:36px;margin-bottom:8px}
+.appointment p{font-size:13px;color:#e4e9de}
+.contact{padding:95px 0}
+.contact-grid{display:grid;grid-template-columns:.9fr 1.1fr;gap:60px}
+.contact-copy>p{font-size:14px;color:var(--muted);line-height:1.9}
+.contact-item{display:flex;gap:14px;margin-top:23px;align-items:flex-start}
+.contact-icon{width:44px;height:44px;display:grid;place-items:center;background:var(--pale);color:var(--green);font-size:19px;flex-shrink:0}
+.contact-item strong{display:block;color:var(--deep);font-size:12px}
+.contact-item a,.contact-item span{font-size:12px;color:var(--muted);overflow-wrap:anywhere}
+.map{min-height:390px;overflow:hidden;background:var(--cream)}
+.map iframe{width:100%;height:100%;min-height:390px;border:0}
+.tech-promo{padding:85px 0;background:#edf0e8}
+.promo-card{background:var(--white);padding:45px;border:1px solid #e0e5d9;border-radius:5px;display:grid;grid-template-columns:1.2fr .8fr;gap:35px;align-items:center}
+.promo-kicker{font-size:10px;letter-spacing:3px;color:var(--green);font-weight:800;margin-bottom:14px}
+.promo-card h2{font-size:clamp(30px,4vw,42px)}
+.promo-card p{font-size:13px;color:var(--muted);line-height:1.9}
+.benefits{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin:22px 0}
+.benefits span{font-size:11px;color:#596451}
+.promo-actions{display:flex;gap:9px;flex-wrap:wrap;margin-top:18px}
+.promo-actions .btn{font-size:10px;padding:13px}
+.price-card{background:var(--deep);color:white;padding:30px;border-radius:4px}
+.price-card small{color:#d9d8b9;font-size:10px;letter-spacing:2px;font-weight:800}
+.price{font-family:'Playfair Display',serif;font-size:48px;margin:8px 0}
+.price span{font-family:'DM Sans',sans-serif;font-size:12px}
+.price-card p{font-size:12px;color:#d9e0d7}
+.price-card .discount{color:#a9dfb9;font-weight:800;margin-top:12px}
+.price-card hr{border:0;border-top:1px solid #ffffff35;margin:22px 0}
+footer{background:#283a2d;color:#d4dfd0;padding:55px 0 20px}
+.footer-grid{display:grid;grid-template-columns:1.3fr 1fr 1fr;gap:35px;padding-bottom:40px}
+footer h3{font-family:'Playfair Display',serif;font-size:19px;color:white;font-weight:500;margin-bottom:15px}
+footer p,footer a{font-size:12px;color:#c3d0bf;line-height:2}
+footer a:hover{color:#e4d8b6}
+.footer-bottom{border-top:1px solid #ffffff26;padding-top:22px;text-align:center;font-size:11px;color:#c0ccbb;line-height:1.9}
+.footer-bottom a{color:#e1d5b4;font-weight:800}
+.whatsapp{position:fixed;right:22px;bottom:22px;width:55px;height:55px;border-radius:50%;background:#20b96b;color:white;display:grid;place-items:center;font-size:24px;z-index:60;box-shadow:0 7px 24px #0003}
+.popup{position:fixed;inset:0;background:#17251bd9;z-index:100;display:grid;place-items:center;padding:20px}
+.popup-box{width:min(470px,100%);background:var(--white);padding:36px;border-radius:6px;text-align:center}
+.popup-logo{width:55px;height:55px;background:var(--green);color:white;display:grid;place-items:center;margin:0 auto 20px;font-family:'Playfair Display',serif;font-size:25px}
+.popup-box h2{font-size:28px;margin-bottom:12px}
+.popup-box p{font-size:12px;color:var(--muted);line-height:1.9;margin-bottom:17px}
+.popup-box .btn{width:100%;margin-bottom:9px}
+@media(max-width:850px){
+ .navlinks{display:none;position:absolute;top:82px;left:0;right:0;background:var(--white);padding:25px 5%;border-bottom:1px solid var(--line);flex-direction:column;align-items:flex-start}
+ .navlinks.show{display:flex}
+ .menu-btn{display:block}
+ .nav>.btn{display:none}
+ .intro-grid,.experience-grid,.contact-grid{grid-template-columns:1fr;gap:40px}
+ .service-grid{grid-template-columns:repeat(2,1fr)}
+ .promo-card{grid-template-columns:1fr;padding:30px}
+ .inspiration-grid{grid-template-columns:repeat(2,1fr)}
+}
+@media(max-width:580px){
+ .topbar .container{justify-content:center;text-align:center}
+ .hero{min-height:610px}
+ .hero h1{letter-spacing:-.5px}
+ .intro,.services,.experience,.gallery,.quote,.inspiration,.contact{padding:65px 0}
+ .service-grid,.inspiration-grid{grid-template-columns:1fr}
+ .gallery-grid{grid-template-columns:1fr 1fr;grid-template-rows:170px 170px 170px}
+ .gallery-grid img:first-child{grid-row:auto;grid-column:span 2}
+ .gallery-grid img:last-child{grid-column:span 2}
+ .appointment .container{display:block}
+ .appointment .btn{margin-top:20px}
+ .experience-points,.benefits{grid-template-columns:1fr}
+ .footer-grid{grid-template-columns:1fr}
+ .promo-card{padding:22px}
+}
+</style>
+</head>
+<body>
+
+<div class="topbar">
+ <div class="container">
+  <span>HAIR · HEALTH · BEAUTY · INNISFAIL, QUEENSLAND</span>
+  <span>Appointments & enquiries: <a href="tel:+61422813911">0422 813 911</a></span>
+ </div>
+</div>
+
+<header>
+ <div class="container nav">
+  <a href="#home" class="brand">Nourish<small>HAIR · HEALTH · BEAUTY</small></a>
+  <nav class="navlinks" id="navLinks">
+   <a href="#home">HOME</a>
+   <a href="#about">OUR SALON</a>
+   <a href="#services">SERVICES</a>
+   <a href="#gallery">GALLERY</a>
+   <a href="#contact">CONTACT</a>
+  </nav>
+  <a href="#contact" class="btn btn-green">GET IN TOUCH ↗</a>
+  <button class="menu-btn" onclick="toggleMenu()" aria-label="Open menu">☰</button>
+ </div>
+</header>
+
+<main>
+<section class="hero" id="home">
+ <div class="container">
+  <div class="hero-copy">
+   <div class="eyebrow">A little time for yourself · Innisfail</div>
+   <h1>Feel beautiful.<br><em>Feel nourished.</em></h1>
+   <p>Welcome to Nourish Hair Health Beauty. A place to explore hair and beauty inspiration, take a moment for yourself and connect with the salon team in Innisfail Estate.</p>
+   <div class="hero-actions">
+    <a href="tel:+61422813911" class="btn btn-green">☎ CALL 0422 813 911</a>
+    <a href="#services" class="btn btn-outline">EXPLORE THE SALON ↓</a>
+   </div>
+   <div class="hero-meta">
+    <span>Hair & Beauty</span>
+    <span>Innisfail Estate</span>
+    <span>Appointments & Enquiries</span>
+   </div>
+  </div>
+ </div>
+</section>
+
+<section class="intro" id="about">
+ <div class="container intro-grid">
+  <div class="intro-images">
+   <img src="https://images.unsplash.com/photo-1560066984-138dadb4c035?auto=format&fit=crop&w=1100&q=90"
+    onerror="this.onerror=null;this.src='https://images.unsplash.com/photo-1522337360788-8b13dee7a37e?auto=format&fit=crop&w=1100&q=85'"
+    alt="Beautiful hair salon interior">
+   <img class="intro-inset" src="https://images.unsplash.com/photo-1521590832167-7bcbfaa6381f?auto=format&fit=crop&w=650&q=85"
+    onerror="this.onerror=null;this.src='https://images.unsplash.com/photo-1560066984-138dadb4c035?auto=format&fit=crop&w=650&q=80'"
+    alt="Salon styling space">
+   <div class="image-caption">Your time. Your moment.</div>
+  </div>
+  <div class="intro-copy">
+   <div class="kicker">Welcome to Nourish</div>
+   <h2>A space to feel good, inside and out.</h2>
+   <p>Beauty is personal. It is about feeling comfortable, confident and taking time to care for yourself.</p>
+   <p>Nourish Hair Health Beauty is located at Cavan Close in Innisfail Estate, Queensland. The salon brings hair and beauty together under one name.</p>
+   <p>Whether you are exploring a fresh look or simply looking for a little time for yourself, connect with the team to discuss your needs and available appointments.</p>
+   <div class="signature">Nourish Hair Health Beauty</div>
+  </div>
+ </div>
+</section>
+
+<section class="services" id="services">
+ <div class="container">
+  <div class="section-heading">
+   <div class="kicker">Discover the salon</div>
+   <h2>Beauty, care & personal style.</h2>
+   <p class="section-desc">Explore the salon's hair and beauty focus. Contact the team directly to confirm specific treatments, services, availability and appointment details.</p>
+  </div>
+  <div class="service-grid">
+   <article class="service-card">
+    <div class="service-icon">✂</div>
+    <h3>Hair Styling</h3>
+    <p>Explore hair styling inspiration and discuss the look you have in mind with the salon team.</p>
+   </article>
+   <article class="service-card">
+    <div class="service-icon">✧</div>
+    <h3>Hair Care</h3>
+    <p>Give your hair some attention and discuss your hair care interests and requirements.</p>
+   </article>
+   <article class="service-card">
+    <div class="service-icon">❀</div>
+    <h3>Beauty</h3>
+    <p>Connect with the salon to ask about its beauty services and available options.</p>
+   </article>
+   <article class="service-card">
+    <div class="service-icon">♡</div>
+    <h3>Personal Care</h3>
+    <p>Make time for yourself and explore ways to enjoy a little self-care.</p>
+   </article>
+   <article class="service-card">
+    <div class="service-icon">☼</div>
+    <h3>Fresh Looks</h3>
+    <p>Bring your ideas and inspiration to a conversation about your preferred look.</p>
+   </article>
+   <article class="service-card">
+    <div class="service-icon">✿</div>
+    <h3>Salon Experience</h3>
+    <p>Get in touch with Nourish to find out more about the salon and appointment availability.</p>
+   </article>
+  </div>
+ </div>
+</section>
+
+<section class="experience">
+ <div class="container experience-grid">
+  <div class="experience-copy">
+   <div class="kicker">A moment for you</div>
+   <h2>Because self-care is never time wasted.</h2>
+   <p>Sometimes a little change can make you feel refreshed. Sometimes it is simply about slowing down and making time for yourself.</p>
+   <p>At Nourish Hair Health Beauty, the focus is on hair, health and beauty. Reach out to discuss your preferences and the services currently available.</p>
+   <div class="experience-points">
+    <div class="experience-point"><strong>Hair</strong><span>Personal style and care</span></div>
+    <div class="experience-point"><strong>Beauty</strong><span>Beauty inspiration</span></div>
+    <div class="experience-point"><strong>Confidence</strong><span>Feel good in your own style</span></div>
+    <div class="experience-point"><strong>Wellbeing</strong><span>Make time for yourself</span></div>
+   </div>
+   <a href="tel:+61422813911" class="btn btn-green" style="margin-top:30px">CONTACT THE SALON</a>
+  </div>
+  <div class="experience-photo">
+   <img src="https://images.unsplash.com/photo-1522337360788-8b13dee7a37e?auto=format&fit=crop&w=1100&q=90"
+    onerror="this.onerror=null;this.src='https://images.unsplash.com/photo-1560066984-138dadb4c035?auto=format&fit=crop&w=1100&q=85'"
+    alt="Hairdresser styling long hair">
+  </div>
+ </div>
+</section>
+
+<section class="gallery" id="gallery">
+ <div class="container">
+  <div class="section-heading">
+   <div class="kicker">The inspiration gallery</div>
+   <h2>Find your next look.</h2>
+   <p class="section-desc">A collection of hair, salon and beauty inspiration to help you discover styles and ideas you love.</p>
+  </div>
+  <div class="gallery-grid">
+   <img src="https://images.unsplash.com/photo-1522337360788-8b13dee7a37e?auto=format&fit=crop&w=1100&q=90"
+    onerror="this.onerror=null;this.src='https://images.unsplash.com/photo-1560066984-138dadb4c035?auto=format&fit=crop&w=1100&q=85'"
+    alt="Hair styling inspiration">
+   <img src="https://images.unsplash.com/photo-1560066984-138dadb4c035?auto=format&fit=crop&w=800&q=85"
+    onerror="this.onerror=null;this.src='https://images.unsplash.com/photo-1521590832167-7bcbfaa6381f?auto=format&fit=crop&w=800&q=80'"
+    alt="Modern beauty salon">
+   <img src="https://images.unsplash.com/photo-1521590832167-7bcbfaa6381f?auto=format&fit=crop&w=800&q=85"
+    onerror="this.onerror=null;this.src='https://images.unsplash.com/photo-1560066984-138dadb4c035?auto=format&fit=crop&w=800&q=80'"
+    alt="Salon interior">
+   <img src="https://images.unsplash.com/photo-1595476108010-b4d1f102b1b1?auto=format&fit=crop&w=800&q=85"
+    onerror="this.onerror=null;this.src='https://images.unsplash.com/photo-1522337360788-8b13dee7a37e?auto=format&fit=crop&w=800&q=80'"
+    alt="Hair and beauty styling">
+   <img src="https://images.unsplash.com/photo-1519699047748-de8e457a634e?auto=format&fit=crop&w=800&q=85"
+    onerror="this.onerror=null;this.src='https://images.unsplash.com/photo-1522337360788-8b13dee7a37e?auto=format&fit=crop&w=800&q=80'"
+    alt="Hair style inspiration">
+  </div>
+  <p class="gallery-note">Gallery photographs are illustrative stock images, not verified photographs of Nourish Hair Health Beauty or its clients.</p>
+ </div>
+</section>
+
+<section class="quote">
+ <div class="container">
+  <div class="quote-mark">“</div>
+  <blockquote>Take a little time to nourish yourself. Confidence looks beautiful on everyone.</blockquote>
+  <p>HAIR · HEALTH · BEAUTY</p>
+ </div>
+</section>
+
+<section class="inspiration">
+ <div class="container">
+  <div class="section-heading">
+   <div class="kicker">A little more inspiration</div>
+   <h2>Beauty in the details.</h2>
+   <p class="section-desc">From beautiful hair to inviting salon spaces, explore more visual inspiration.</p>
+  </div>
+  <div class="inspiration-grid">
+   <div class="inspiration-card">
+    <img src="https://images.unsplash.com/photo-1595476108010-b4d1f102b1b1?auto=format&fit=crop&w=900&q=85"
+     onerror="this.onerror=null;this.src='https://images.unsplash.com/photo-1522337360788-8b13dee7a37e?auto=format&fit=crop&w=900&q=80'"
+     alt="Hair styling">
+    <div><h3>Hair Inspiration</h3><p>Discover styles that express you.</p></div>
+   </div>
+   <div class="inspiration-card">
+    <img src="https://images.unsplash.com/photo-1560066984-138dadb4c035?auto=format&fit=crop&w=900&q=85"
+     onerror="this.onerror=null;this.src='https://images.unsplash.com/photo-1521590832167-7bcbfaa6381f?auto=format&fit=crop&w=900&q=80'"
+     alt="Beautiful salon space">
+    <div><h3>Salon Moments</h3><p>Make a little time for yourself.</p></div>
+   </div>
+   <div class="inspiration-card">
+    <img src="https://images.unsplash.com/photo-1519699047748-de8e457a634e?auto=format&fit=crop&w=900&q=85"
+     onerror="this.onerror=null;this.src='https://images.unsplash.com/photo-1522337360788-8b13dee7a37e?auto=format&fit=crop&w=900&q=80'"
+     alt="Long hair beauty inspiration">
+    <div><h3>Personal Style</h3><p>Feel confident in your own look.</p></div>
+   </div>
+  </div>
+  <p class="gallery-note">Illustrative stock photography.</p>
+ </div>
+</section>
+
+<section class="appointment">
+ <div class="container">
+  <div>
+   <h2>Ready for a little Nourish time?</h2>
+   <p>Contact the salon to discuss your requirements and appointment availability.</p>
+  </div>
+  <a href="tel:+61422813911" class="btn btn-light">☎ CALL 0422 813 911</a>
+ </div>
+</section>
+
+<section class="contact" id="contact">
+ <div class="container contact-grid">
+  <div class="contact-copy">
+   <div class="kicker">Find us</div>
+   <h2>We'd love to hear from you.</h2>
+   <p>For enquiries about hair and beauty services or appointment availability, contact Nourish Hair Health Beauty directly.</p>
+   <div class="contact-item">
+    <div class="contact-icon">⌖</div>
+    <div><strong>Salon Address</strong><span>16 Cavan Cl, Innisfail Estate QLD 4860, Australia</span></div>
+   </div>
+   <div class="contact-item">
+    <div class="contact-icon">☎</div>
+    <div><strong>Phone</strong><a href="tel:+61422813911">0422 813 911</a></div>
+   </div>
+   <div class="contact-item">
+    <div class="contact-icon">◎</div>
+    <div><strong>Instagram</strong><a href="https://www.instagram.com/emilymae.hair/" target="_blank" rel="noopener">@emilymae.hair ↗</a></div>
+   </div>
+   <div class="contact-item">
+    <div class="contact-icon">f</div>
+    <div><strong>Facebook</strong><a href="https://www.facebook.com/nativehairhealthbeauty" target="_blank" rel="noopener">Visit Facebook page ↗</a></div>
+   </div>
+   <a href="https://www.google.com/maps/dir/?api=1&destination=-17.5196153,146.0346879" target="_blank" rel="noopener" class="btn btn-green" style="margin-top:28px">GET DIRECTIONS ↗</a>
+  </div>
+  <div class="map">
+   <iframe title="Nourish Hair Health Beauty location map" loading="lazy" src="https://www.google.com/maps?q=-17.5196153,146.0346879&output=embed"></iframe>
+  </div>
+ </div>
+</section>
+
+<section class="tech-promo">
+ <div class="container">
+  <div class="promo-card">
+   <div>
+    <div class="promo-kicker">LOVE THIS WEBSITE?</div>
+    <h2>We Can Build A Similar Or Even Better Website For You.</h2>
+    <p>Give your salon or business a beautiful online presence with a custom website, your own domain and a design that reflects your brand.</p>
+    <div class="benefits">
+     <span>✓ Your own custom domain</span>
+     <span>✓ Stronger brand identity</span>
+     <span>✓ 24/7 online availability</span>
+     <span>✓ Appointment enquiries</span>
+     <span>✓ Organic search visibility</span>
+     <span>✓ Mobile-friendly design</span>
+     <span>✓ Showcase services and work</span>
+     <span>✓ Build customer confidence</span>
+    </div>
+    <div class="promo-actions">
+     <a class="btn btn-green" href="https://wa.me/61342361236" target="_blank" rel="noopener">BUILD MY WEBSITE</a>
+     <a class="btn btn-light" href="https://technizen.com.au/pay299" target="_blank" rel="noopener">Get this template</a>
+     <a class="btn btn-light" href="https://technizen.com.au/promo" target="_blank" rel="noopener">Browse other templates</a>
+    </div>
+   </div>
+   <div class="price-card">
+    <small>WEBSITE PACKAGES</small>
+    <div class="price">A$299 <span>/ first year</span></div>
+    <p>Single page website starting at just A$299 for the first year.</p>
+    <p class="discount">Renewal 60% OFF</p>
+    <hr>
+    <p>Get your business online with a custom domain such as <strong>yourbusiness.com.au</strong>.</p>
+    <a href="https://technizen.com.au/promo" target="_blank" rel="noopener" style="display:inline-block;margin-top:20px;color:#d9d8b9;font-size:12px;font-weight:800">EXPLORE TECHNIZEN →</a>
+   </div>
+  </div>
+ </div>
+</section>
+</main>
+
+<footer>
+ <div class="container">
+  <div class="footer-grid">
+   <div>
+    <h3>Nourish Hair Health Beauty</h3>
+    <p>Hair and beauty in Innisfail Estate, Queensland. Take a moment for yourself and get in touch with the salon.</p>
+   </div>
+   <div>
+    <h3>Explore</h3>
+    <p><a href="#about">Our Salon</a><br><a href="#services">Services</a><br><a href="#gallery">Gallery</a><br><a href="#contact">Contact</a></p>
+   </div>
+   <div>
+    <h3>Contact</h3>
+    <p>16 Cavan Cl, Innisfail Estate QLD 4860<br><a href="tel:+61422813911">0422 813 911</a><br><a href="https://www.instagram.com/emilymae.hair/" target="_blank" rel="noopener">Instagram</a></p>
+   </div>
+  </div>
+  <div class="footer-bottom" id="7lbpme">
+
+    This sample website was developed by
+    <a href="https://technizen.in/">Technizen Solutions</a>.
+
+    <br><br>
+
+    Want a website like this for your business?
+    Contact Technizen Solutions.
+
+    <br><br>
+
+    © 2026 Technizen Solutions · Sample Website Concept
+
+  </div>
+ </div>
+</footer>
+
+<a class="whatsapp" href="https://wa.me/61342361236" target="_blank" rel="noopener" aria-label="Contact Technizen on WhatsApp">◉</a>
+
+<div class="popup" id="techPopup">
+ <div class="popup-box">
+  <div class="popup-logo">N</div>
+  <div class="kicker">A website concept by</div>
+  <h2>Technizen Solutions</h2>
+  <p>This is a sample website concept designed and developed by Technizen Solutions. All rights to this sample website design and concept are reserved by Technizen Solutions.</p>
+  <p>Want a professional website for your business? Visit <a href="https://technizen.com.au/promo" target="_blank" rel="noopener" style="color:#536653;font-weight:800">technizen.com.au</a> or contact us on WhatsApp at <strong>+61 3 4236 1236</strong>.</p>
+  <a class="btn btn-green" href="https://wa.me/61342361236" target="_blank" rel="noopener">CONTACT TECHNIZEN</a>
+  <button class="btn btn-light" onclick="closePopup()">CONTINUE TO WEBSITE</button>
+  <p style="font-size:10px;color:#92978d;margin:12px 0 0">Sample website presentation · Technizen Solutions</p>
+ </div>
+</div>
+
+<script>
+function closePopup(){
+ document.getElementById("techPopup").style.display="none";
+}
+document.getElementById("techPopup").addEventListener("click",function(e){
+ if(e.target===this){closePopup();}
+});
+function toggleMenu(){
+ document.getElementById("navLinks").classList.toggle("show");
+}
+document.querySelectorAll(".navlinks a").forEach(function(link){
+ link.addEventListener("click",function(){
+  document.getElementById("navLinks").classList.remove("show");
+ });
+});
+</script>
+</body>
+</html>
